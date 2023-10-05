@@ -2,7 +2,7 @@ Welcome to the PROJETO_SOFTWARE wiki!
 
 # Membros:
 ## Minicurrículo Mateus Kenzo Iochimoto
-Objetivos:
+**Objetivos:**
 * Me aprofundar mais e mais na área de dados e subáreas
 
 Resumo:
@@ -14,15 +14,16 @@ acontecem, hoje um assunto que pra mim era um hobbie está ganhando cada vez mai
 peso e valor na minha vida, e isso tem me dado muito mais ânimo e vontade de continuar
 aprendendo cada vez mais e mais sobre essa área.
 
-Interesses:
+**Interesses:**
 * Áreas relacionadas a dados e afins
 * Fiz uma iniciação científica na área de segurança/nuvem
 * Já fiquei em segundo lugar em um hackathon
 * Atualmente trabalho meio período em uma unidade do Kumon
 
-Curiosidades:
+**Curiosidades:**
 *  Concluinte do curso Kumon de matemática
 * Platinei o jogo “Terraria"
 * Sei tocar bateria
 * Ajudo na transmissão/técnica/louvor da minha igreja
+
 ***
