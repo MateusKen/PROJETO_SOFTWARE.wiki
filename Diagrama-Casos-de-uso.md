@@ -1,0 +1,1 @@
+![](https://github.com/MateusKen/PROJETO_SOFTWARE/blob/main/DiagramaCasosDeUso.drawio.png)
