@@ -27,3 +27,11 @@ aprendendo cada vez mais e mais sobre essa área.
 * Ajudo na transmissão/técnica/louvor da minha igreja
 
 ***
+# Proposta de tema de projeto
+**Sistema smart watch aplicados na área da saúde**
+Nossa proposta é criar um sistema que utilize as funcionalidades de smartwatches para
+medir a pressão, frequência cardíaca, entre outras, para então conectar diretamente esses
+exames ao sistema de hospitais, em que médicos poderiam a partir dessas medições gerar
+alertas com essas informações, assim, potencialmente salvando vidas de um jeito prático
+em que os usuários do sistema não precisem do esforço de se deslocar até hospitais, o que
+facilitaria muito na praticidade para usuários com comorbidades físicas por exemplo
