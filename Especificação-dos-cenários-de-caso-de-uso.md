@@ -5,6 +5,8 @@
 # 2ª edição
 
 
+
 ***
 # **3ª edição 26/11 (atualizado/final)**
+
 [Especificação dos cenários de caso de uso atualizado.docx.pdf](https://github.com/MateusKen/PROJETO_SOFTWARE/files/13468937/Especificacao.dos.cenarios.de.caso.de.uso.atualizado.docx.pdf)
