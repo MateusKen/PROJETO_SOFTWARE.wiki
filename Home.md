@@ -37,7 +37,7 @@ jogo League of Legends, já participando de vários campeonatos amadores a
 semiprofissionais, e atualmente líder do time de LOL da Tecmack.
 
 ***
-# Proposta de tema de projeto
+# Proposta de tema de projeto (antigo)
 **Sistema smart watch aplicados na área da saúde**
 
 Nossa proposta é criar um sistema que utilize as funcionalidades de smartwatches para
@@ -46,3 +46,6 @@ exames ao sistema de hospitais, em que médicos poderiam a partir dessas mediç�
 alertas com essas informações, assim, potencialmente salvando vidas de um jeito prático
 em que os usuários do sistema não precisem do esforço de se deslocar até hospitais, o que
 facilitaria muito na praticidade para usuários com comorbidades físicas por exemplo
+
+# Proposta de tema de projeto 26/11 (atualizado/final)
+**Sistema de agendamento de exames de um consultório**
