@@ -26,6 +26,16 @@ aprendendo cada vez mais e mais sobre essa área.
 * Sei tocar bateria
 * Ajudo na transmissão/técnica/louvor da minha igreja
 
+## Minicurrículo Rodrigo Machado de Assis Oliveira de Lima
+
+Olá eu sou o Rodrigo Machado de Assis Oliveira de Lima,
+Sou estudante de ciência da computação, músico de piano avançado e bateria iniciante e
+cursante dos Colégios Santa cruz e Vera Cruz ao longo da vida. Faço parte de uma startup
+na área de eventos e sou o principal programador web do projeto, com conhecimento
+intermediário da ferramenta React. Proficiente em vários jogos online e semiprofissional do
+jogo League of Legends, já participando de vários campeonatos amadores a
+semiprofissionais, e atualmente líder do time de LOL da Tecmack.
+
 ***
 # Proposta de tema de projeto
 **Sistema smart watch aplicados na área da saúde**
