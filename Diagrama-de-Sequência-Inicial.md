@@ -10,3 +10,4 @@
 _diagrama sequência inicial: agendar exame_
 
 ## Autor: Rodrigo Machado de Assis Oliveira de Lima
+![Diagrama de Sequência Inicial Visualizar Exames Atualizado drawio](https://github.com/MateusKen/PROJETO_SOFTWARE/assets/54600427/862fe89a-ac04-4f5a-b74a-c8100b434f6f)
