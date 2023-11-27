@@ -5,4 +5,6 @@
 
 ***
 # **2ª edição 26/11 (atualizado/final)**
+## Autor: Mateus Kenzo Iochimoto
 ![Diagrama de Sequência Detalhado Agendar Exames Atualizado drawio](https://github.com/MateusKen/PROJETO_SOFTWARE/assets/54600427/874430b6-77ef-438e-b398-4fce1e5a7990)
+_diagrama de sequência detalhado: agendar consulta_
