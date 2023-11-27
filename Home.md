@@ -49,3 +49,5 @@ facilitaria muito na praticidade para usuários com comorbidades físicas por ex
 
 # Proposta de tema de projeto 26/11 (atualizado/final)
 **Sistema de agendamento de exames de um consultório**
+
+Nossa proposta é criar um sistema que utiliza conexão via internet para fazer o agendamento de exames de um consultório.
